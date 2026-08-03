@@ -24,6 +24,10 @@ This project applies **Unsupervised Machine Learning** techniques to segment who
 
 **Dataset:** Wholesale Customers Dataset
 
+Dataset The dataset used in this project was obtained from Kaggle. Original Dataset:
+https://archive.ics.uci.edu/dataset/292/wholesale+customers?utm_source=chatgpt.com
+ Thanks to the dataset author for making this data publicly available.
+
 The dataset contains annual spending information for wholesale customers across different product categories.
 
 ### Features
