@@ -194,7 +194,7 @@ Data Analyst | Machine Learning | Python | Data Science
 
 * LinkedIn: https://www.linkedin.com/in/ghada-elfeki-b5b6692a6
 * GitHub: https://github.com/yourusername
-* Kaggle: https://www.kaggle.com/yourusername (under construction)
+* Kaggle: [https://www.kaggle.com/code/ghadaelfeki/notebookwholesale-customers-ml-project-gh]
 
 ---
 
